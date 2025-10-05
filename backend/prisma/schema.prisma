@@ -1,0 +1,16 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model datasiswa {
+  id            Int      @id @default(autoincrement())
+  nama          String
+  alamat        String
+  jurusan       String
+  tanggal_lahir  DateTime
+}
